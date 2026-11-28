@@ -1,0 +1,17 @@
+Chart saved to outputs/runtime_chart.png
+Runtime data saved to outputs/runtime_results.csv
+{'n': 10, 'sorting_seconds': 1.3320000107341912e-06, 'knapsack_seconds': 0.00013147300001037365}
+{'n': 25, 'sorting_seconds': 2.894000004971531e-06, 'knapsack_seconds': 0.0002968469999871104}
+{'n': 50, 'sorting_seconds': 5.818999994744445e-06, 'knapsack_seconds': 0.0005983300000025338}
+{'n': 100, 'sorting_seconds': 1.3088999992305617e-05, 'knapsack_seconds': 0.0011679380000089168}
+{'n': 200, 'sorting_seconds': 2.9994999977134285e-05, 'knapsack_seconds': 0.0023587310000152684}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

@@ -1,0 +1,16 @@
+from,to,distance
+Depot,NorthPoint,8
+Depot,EastMarket,6
+Depot,WestPark,10
+Depot,SouthGate,7
+Depot,Airport,12
+NorthPoint,EastMarket,5
+NorthPoint,WestPark,4
+NorthPoint,SouthGate,9
+NorthPoint,Airport,11
+EastMarket,WestPark,7
+EastMarket,SouthGate,4
+EastMarket,Airport,8
+WestPark,SouthGate,6
+WestPark,Airport,9
+SouthGate,Airport,5
